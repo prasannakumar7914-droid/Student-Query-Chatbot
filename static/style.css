@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+.chatbot {
+    width: 500px;
+    height: 650px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Header */
+
+.chat-header {
+    background: #2563eb;
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header h1 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.chat-header p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.status {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.status span {
+    display: inline-block;
+
+    width: 8px;
+    height: 8px;
+
+    background: #22c55e;
+
+    border-radius: 50%;
+
+    margin-right: 5px;
+}
+
+
+/* Chat Box */
+
+.chat-box {
+    flex: 1;
+
+    padding: 20px;
+
+    overflow-y: auto;
+
+    background: #f8fafc;
+}
+
+
+/* Messages */
+
+.message {
+    display: flex;
+
+    margin-bottom: 18px;
+
+    gap: 10px;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #dbeafe;
+
+    flex-shrink: 0;
+}
+
+.message-content {
+    max-width: 75%;
+
+    padding: 12px 15px;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+.bot-message .message-content {
+    background: white;
+
+    border: 1px solid #e2e8f0;
+}
+
+.user-message {
+    justify-content: flex-end;
+}
+
+.user-message .message-content {
+    background: #2563eb;
+
+    color: white;
+}
+
+function clearChat() {
+
+    const chatBox = document.getElementById("chatBox");
+
+    chatBox.innerHTML = `
+        <div class="bot">
+            <strong>Bot:</strong>
+            <p>
+                Hello! 👋 Welcome to the Student Query Chatbot.
+                How can I help you?
+            </p>
+        </div>
+    `;
+}
+
+
+/* Input */
+
+.input-area {
+    padding: 15px;
+
+    display: flex;
+
+    gap: 10px;
+
+    border-top: 1px solid #e2e8f0;
+
+    background: white;
+}
+
+.input-area input {
+    flex: 1;
+
+    padding: 12px 15px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 25px;
+
+    outline: none;
+
+    font-size: 14px;
+}
+
+.input-area input:focus {
+    border-color: #2563eb;
+}
+
+.input-area button {
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #2563eb;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.input-area button:hover {
+    background: #1d4ed8;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    body {
+        background: white;
+    }
+
+    .chatbot {
+        width: 100%;
+        height: 100vh;
+
+        border-radius: 0;
+    }
+
+    .chat-header h1 {
+        font-size: 18px;
+    }
+    .clear-button {
+    border: none;
+    background: #757575;
+    color: white;
+    padding: 0 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.clear-button:hover {
+    background: #555555;
+}
+
+/* =========================================================
+   ONLY REQUESTED CHANGES
+   1. Smaller center message box
+   2. Structural chat area
+   ========================================================= */
+
+/* Main chat/message structural container */
+.chat-box {
+    position: relative;
+    width: calc(100% - 70px);
+    height: calc(100% - 35px);
+    margin: 18px auto;
+    padding: 28px 35px;
+    box-sizing: border-box;
+
+    border: 1px solid rgba(255, 20, 80, 0.45);
+    border-radius: 16px;
+
+    background: rgba(8, 0, 5, 0.20);
+
+    box-shadow:
+        inset 0 0 25px rgba(255, 20, 80, 0.025);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* Keep the existing background particles visible */
+.chat-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    background: transparent;
+}
+
+
+/* Smaller chatbot message */
+.message.bot-message {
+    width: fit-content;
+    max-width: 430px;
+    min-width: 0;
+
+    padding: 18px 22px;
+    margin: 8px 0 18px 0;
+
+    border-radius: 14px;
+
+    box-sizing: border-box;
+
+    line-height: 1.55;
+
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+
+/* Make the first welcome message especially compact */
+.message.bot-message:first-child {
+    width: fit-content;
+    max-width: 430px;
+    min-height: auto;
+
+    padding: 18px 22px;
+}
+
+
+/* Prevent unnecessary vertical stretching */
+.bot-message p {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* User messages remain compact */
+.message.user-message {
+    width: fit-content;
+    max-width: 430px;
+
+    padding: 12px 18px;
+    margin: 8px 0;
+
+    border-radius: 14px;
+
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+
+/* Keep message contents naturally sized */
+.message {
+    height: auto;
+    min-height: 0;
+}
+
+
+/* Scrollbar stays clean */
+.chat-box::-webkit-scrollbar {
+    width: 5px;
+}
+
+.chat-box::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+    background: rgba(255, 20, 80, 0.55);
+    border-radius: 10px;
+}
+
+} 

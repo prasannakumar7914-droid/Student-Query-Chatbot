@@ -1,0 +1,311 @@
+{
+    "greeting": {
+        "questions": [
+            "hi",
+            "hello",
+            "hey",
+            "good morning",
+            "good afternoon",
+            "good evening",
+            "hello chatbot",
+            "hi chatbot"
+        ],
+        "answer": "Hello! 👋 Welcome to the Student Query Chatbot. How can I help you?"
+    },
+
+    "courses": {
+        "questions": [
+            "what courses are available",
+            "what courses does the college offer",
+            "which courses are offered",
+            "what branches are available",
+            "what programs are available",
+            "what degrees are offered",
+            "what can I study",
+            "which branches does the college have",
+            "what are the courses",
+            "tell me about courses"
+        ],
+        "answer": "The college offers courses in Computer Science, Electronics, Mechanical Engineering, Civil Engineering and other departments."
+    },
+
+    "fees": {
+        "questions": [
+            "what are the fees",
+            "how much is the fee",
+            "what is the fee structure",
+            "how much does the course cost",
+            "what are the tuition fees",
+            "tell me about fees",
+            "how much is college fee",
+            "what is the tuition fee",
+            "course fee",
+            "fee details"
+        ],
+        "answer": "The fee structure depends on the course and category. Please contact the college office for the latest fee details."
+    },
+
+    "timings": {
+        "questions": [
+            "what are the college timings",
+            "what is the college timing",
+            "when does college start",
+            "when does college end",
+            "what are the working hours",
+            "college timings",
+            "when does college open",
+            "when does college close",
+            "college working hours",
+            "what time does college start"
+        ],
+        "answer": "The college working hours are generally from 9:00 AM to 4:30 PM."
+    },
+
+    "admission": {
+        "questions": [
+            "how can I get admission",
+            "how do I apply for admission",
+            "what is the admission process",
+            "how to apply",
+            "when is admission",
+            "tell me about admission",
+            "how can I apply",
+            "where can I apply for admission",
+            "admission procedure",
+            "how to get admission"
+        ],
+        "answer": "Admission requirements depend on the course. Please contact the admission office for detailed admission information."
+    },
+
+    "eligibility": {
+        "questions": [
+            "what is the eligibility",
+            "who is eligible",
+            "what are the eligibility requirements",
+            "what qualification is required",
+            "what are the admission requirements",
+            "eligibility criteria",
+            "who can apply",
+            "what qualification do I need",
+            "eligibility for admission",
+            "admission eligibility"
+        ],
+        "answer": "Eligibility requirements vary depending on the course. Please check the admission guidelines or contact the college office."
+    },
+
+    "contact": {
+        "questions": [
+            "how can I contact the college",
+            "what is the college phone number",
+            "what is the college email",
+            "how do I contact the office",
+            "contact information",
+            "college contact number",
+            "college phone number",
+            "college email address",
+            "how can I contact the office",
+            "contact details"
+        ],
+        "answer": "You can contact the college office through the official phone number or email provided by the administration."
+    },
+
+    "location": {
+        "questions": [
+            "where is the college located",
+            "where is the college",
+            "what is the college address",
+            "where is the college situated",
+            "college location",
+            "college address",
+            "where can I find the college",
+            "location of college"
+        ],
+        "answer": "The college is located in Karnataka, India."
+    },
+
+    "hostel": {
+        "questions": [
+            "is hostel available",
+            "does the college have hostel",
+            "is hostel facility available",
+            "are hostels available",
+            "does the college provide accommodation",
+            "hostel facility",
+            "is hostel available for students",
+            "does college provide hostel",
+            "hostel accommodation",
+            "hostel facilities"
+        ],
+        "answer": "Yes, hostel facilities may be available for students. Please contact the college administration for availability and fees."
+    },
+
+    "library": {
+        "questions": [
+            "does the college have a library",
+            "is library available",
+            "does the college provide library",
+            "is there a library",
+            "library facility",
+            "tell me about the library",
+            "college library",
+            "library facilities",
+            "can students use the library",
+            "is library available for students"
+        ],
+        "answer": "Yes, the college provides library facilities for students to support their academic studies."
+    },
+
+    "transport": {
+        "questions": [
+            "is transport available",
+            "does the college have buses",
+            "is bus facility available",
+            "college transportation",
+            "is college bus available",
+            "transport facility",
+            "college bus",
+            "bus transportation",
+            "does college provide transport",
+            "transportation facilities"
+        ],
+        "answer": "College transportation facilities may be available on selected routes. Please contact the college office for route and timing details."
+    },
+
+    "laboratory": {
+        "questions": [
+            "does the college have labs",
+            "are laboratories available",
+            "is laboratory facility available",
+            "does the college have computer labs",
+            "lab facilities",
+            "laboratory facilities",
+            "college laboratories",
+            "are computer labs available",
+            "does college have practical labs",
+            "lab facility"
+        ],
+        "answer": "The college provides laboratory facilities for practical learning and academic activities."
+    },
+
+    "departments": {
+        "questions": [
+            "what departments are available",
+            "which departments are there",
+            "what departments does the college have",
+            "college departments",
+            "list of departments",
+            "engineering departments",
+            "what branches does the college have",
+            "available departments"
+        ],
+        "answer": "The college has departments such as Computer Science, Electronics, Mechanical Engineering, Civil Engineering and other academic departments."
+    },
+
+    "faculty": {
+        "questions": [
+            "who are the faculty",
+            "tell me about faculty",
+            "faculty members",
+            "college teachers",
+            "teachers in college",
+            "who teaches in the college",
+            "faculty information",
+            "teaching staff",
+            "college professors",
+            "faculty details"
+        ],
+        "answer": "The college has qualified faculty members for different departments. Please contact the respective department for faculty details."
+    },
+
+    "placements": {
+        "questions": [
+            "does the college provide placements",
+            "are placements available",
+            "what about placements",
+            "college placements",
+            "placement opportunities",
+            "does college have placement",
+            "placement facility",
+            "companies visiting college",
+            "campus placement",
+            "placement information"
+        ],
+        "answer": "The college provides placement support and career guidance to eligible students. Please contact the placement department for current company and placement details."
+    },
+
+    "exams": {
+        "questions": [
+            "when are the exams",
+            "exam schedule",
+            "college exams",
+            "when is the semester exam",
+            "semester examinations",
+            "exam timetable",
+            "when will exams start",
+            "exam dates",
+            "examination schedule",
+            "tell me about exams"
+        ],
+        "answer": "Examination dates and schedules are announced by the college according to the academic calendar. Please check the official examination schedule."
+    },
+
+    "scholarship": {
+        "questions": [
+            "are scholarships available",
+            "does college provide scholarship",
+            "scholarship facility",
+            "how can I get scholarship",
+            "what scholarships are available",
+            "scholarship information",
+            "student scholarships",
+            "financial assistance",
+            "scholarship opportunities",
+            "can students get scholarships"
+        ],
+        "answer": "Scholarships may be available for eligible students based on government schemes and college guidelines. Please contact the college office for current scholarship information."
+    },
+
+    "holidays": {
+        "questions": [
+            "when are the college holidays",
+            "what are the holidays",
+            "college holiday list",
+            "when is vacation",
+            "college vacation",
+            "holiday schedule",
+            "college holidays",
+            "when does college have vacation",
+            "holiday information",
+            "academic holidays"
+        ],
+        "answer": "College holidays are based on the academic calendar. Please check the official college calendar."
+    },
+
+    "thanks": {
+        "questions": [
+            "thank you",
+            "thanks",
+            "thankyou",
+            "thanks for helping",
+            "thank you so much",
+            "thanks chatbot",
+            "thank you chatbot",
+            "that was helpful"
+        ],
+        "answer": "You're welcome! 😊 I'm happy to help."
+    },
+
+    "goodbye": {
+        "questions": [
+            "bye",
+            "goodbye",
+            "see you",
+            "exit",
+            "quit",
+            "bye chatbot",
+            "goodbye chatbot",
+            "see you later"
+        ],
+        "answer": "Goodbye! 👋 Have a great day!"
+    }
+}
